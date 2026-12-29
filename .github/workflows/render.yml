@@ -23,8 +23,8 @@ jobs:
           sudo apt-get install -y ffmpeg fonts-dejavu-core
           pip install edge-tts
 
-      - name: Run Video Pipeline
-        run: run: ls -la
+      - name: Run Video Pipeline 
+      run: ls-la'
 
       - name: Upload Final Video
         uses: actions/upload-artifact@v4
