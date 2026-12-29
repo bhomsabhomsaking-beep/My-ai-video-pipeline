@@ -6,7 +6,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30 # 10 मिनट के वीडियो रेंडरिंग के लिए पर्याप्त समय
+    timeout-minutes: 30 minutes 
 
     steps:
       - name: Checkout repository
