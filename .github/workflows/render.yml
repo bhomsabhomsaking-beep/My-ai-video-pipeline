@@ -24,8 +24,8 @@ run: |
       run: ls-la'
 
       - name: Upload Final Video
-  
-    uses: actions/upload-artifact@v4
+
+ uses: actions/upload-artifact@v4
 with: 
 name: final-ai-video 
 path: output/*.mp4
