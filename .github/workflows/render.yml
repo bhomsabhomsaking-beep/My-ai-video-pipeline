@@ -24,7 +24,7 @@ jobs:
           pip install edge-tts
 
       - name: Run Video Pipeline
-        run: GIHUB_WORKSPACE}/build_video.py`
+        run: 'python build_video.py
 
       - name: Upload Final Video
         uses: actions/upload-artifact@v4
