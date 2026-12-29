@@ -1,0 +1,23 @@
+{
+  "title": "my_10min_ai_video",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "scenes": [
+    {
+      "id": 1,
+      "duration": 10,
+      "narration": "नमस्कार दोस्तों! आज हम देखेंगे कि मोबाइल से AI वीडियो पाइपलाइन कैसे काम करती है।",
+      "media_type": "color",
+      "bg_color": "#1e293b",
+      "text_overlay": "Scene 1: AI Pipeline Start"
+    },
+    {
+      "id": 2,
+      "duration": 10,
+      "narration": "यह दूसरा सीन है, जहाँ GitHub Actions खुद आवाज़ और वीडियो को जोड़कर रेंडर कर रहा है।",
+      "media_type": "color",
+      "bg_color": "#0f172a",
+      "text_overlay": "Scene 2: Auto Cloud Render"
+    }
+  ]
+}
